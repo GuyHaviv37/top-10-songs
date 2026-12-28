@@ -14,6 +14,88 @@ export type YearList = {
 };
 
 export const songsByYear: YearList = {
+  2026: [
+    { 
+      title: "Bobby",
+      artist: "Phoebe Bridgers",
+      album: "Lost Weekend",
+      youtubeUrl: "https://www.youtube.com/watch?v=XlnQKVBQS60",
+      albumCover: "https://dn711601.ca.archive.org/0/items/mbid-0149cad2-7e15-440c-a14a-897b964da504/mbid-0149cad2-7e15-440c-a14a-897b964da504-46958133851_thumb250.jpg",
+      genre: "Indie folk" 
+    },
+    { 
+      title: "Starting From Zero",
+      artist: "Justice (feat. Michael McDonald)",
+      album: "Grand Theft Auto VI: The Album",
+      youtubeUrl: "https://www.youtube.com/watch?v=hYvK824FQK8",
+      albumCover: "https://ia800905.us.archive.org/4/items/mbid-5c0b54fe-d8ad-46aa-a29e-25c2077fc835/mbid-5c0b54fe-d8ad-46aa-a29e-25c2077fc835-46212359635_thumb250.jpg",
+      genre: "Pop" 
+    },
+    { 
+      title: "LOVE YOU LESS",
+      artist: "Joji",
+      album: "Piss In The Wind",
+      youtubeUrl: "https://www.youtube.com/watch?v=cqsmlQdGCnk",
+      albumCover: "https://dn720803.ca.archive.org/0/items/mbid-bcb12afa-9534-4e75-a25b-05b51823d74a/mbid-bcb12afa-9534-4e75-a25b-05b51823d74a-44325619507_thumb250.jpg",
+      genre: "Indie rock" 
+    },
+    { 
+      title: "All I Did Was Dream of You",
+      artist: "beabadoobee (feat. The Marías)",
+      album: "All I Did Was Dream of You (feat. The Marías) - Single",
+      youtubeUrl: "https://www.youtube.com/watch?v=qV91x2YT9zI",
+      albumCover: "https://ia600906.us.archive.org/22/items/mbid-691aa625-4050-4888-ad2f-cea02cf5b32b/mbid-691aa625-4050-4888-ad2f-cea02cf5b32b-44586826585_thumb250.jpg",
+      genre: "Indie rock" 
+    },
+    { 
+      title: "brand new chanel$",
+      artist: "Slayyyter",
+      album: "wor$t girl in america",
+      youtubeUrl: "https://www.youtube.com/watch?v=oQfWa3WQXqg",
+      albumCover: "https://dn721903.ca.archive.org/0/items/mbid-b0241252-7f98-4218-b441-e8c1dcc59738/mbid-b0241252-7f98-4218-b441-e8c1dcc59738-46369782784_thumb250.jpg",
+      genre: "Electropop" 
+    },
+    { 
+      title: "Camera",
+      artist: "Charli xcx",
+      album: "Music, Fashion, Film",
+      youtubeUrl: "https://www.youtube.com/watch?v=eO3zsYsDnbI",
+      albumCover: "https://ia800608.us.archive.org/27/items/mbid-37b917a7-bfe9-4965-bfe8-36dc25ddfdf3/mbid-37b917a7-bfe9-4965-bfe8-36dc25ddfdf3-45790636735_thumb250.jpg",
+      genre: "Pop" 
+    },
+    { 
+      title: "Far Side of the Moon",
+      artist: "Chet Faker",
+      album: "A Love for Strangers",
+      youtubeUrl: "https://www.youtube.com/watch?v=kHtzoA6vvhM",
+      albumCover: "https://dn721900.ca.archive.org/0/items/mbid-b16ceb73-515c-4e50-aee3-84f6a0bfe696/mbid-b16ceb73-515c-4e50-aee3-84f6a0bfe696-43381445754_thumb250.jpg",
+      genre: "Alternative" 
+    },
+    { 
+      title: "The Great Divide: The Last Of The Bugs",
+      artist: "Noah Kahan",
+      album: "The Great Divide",
+      youtubeUrl: "https://www.youtube.com/watch?v=SKs80r2Lp34",
+      albumCover: "https://dn720904.ca.archive.org/0/items/mbid-e960b780-f169-49bc-96f8-f5b7ae262782/mbid-e960b780-f169-49bc-96f8-f5b7ae262782-44262622205_thumb250.jpg",
+      genre: "Indie folk" 
+    },
+    { 
+      title: "CAN WE IGNORE IT? :( (Live from Apple Music Studios)",
+      artist: "Lola Young",
+      album: "Lola Young: Music Room",
+      youtubeUrl: "https://www.youtube.com/watch?v=pN8fvaDT1kM",
+      albumCover: "https://dn710108.ca.archive.org/0/items/mbid-3684989a-d049-4c1b-bf87-84f1e6ec49e2/mbid-3684989a-d049-4c1b-bf87-84f1e6ec49e2-45180819910_thumb250.jpg",
+      genre: "Pop" 
+    },
+    { 
+      title: "Hannah Montana",
+      artist: "Rex Orange County",
+      album: "Dream Fatigue",
+      youtubeUrl: "https://www.youtube.com/watch?v=xzMAqu2-k6A",
+      albumCover: "https://dn710504.ca.archive.org/0/items/mbid-3341ca4e-b464-4428-98b4-2c556302f105/mbid-3341ca4e-b464-4428-98b4-2c556302f105-46273267651_thumb250.jpg",
+      genre: "Alternative" 
+    },
+  ],
   2025: [
     {
       title: "Mr. Mounteback",
