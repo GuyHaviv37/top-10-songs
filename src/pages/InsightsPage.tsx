@@ -131,36 +131,6 @@ function InsightsPage() {
                         As each year I compiled my top 10 favorite songs, I had to try and look deeper into the data. Looking back reveals interesting patterns in how my musical taste has evolved and changed over time. Here are some of the interesting patterns I found.
                     </p>
 
-                    <div className="mt-8 p-6 bg-slate-800/50 rounded-lg">
-                        <Line options={options} data={data} />
-                    </div>
-
-                    <h2>Genre Evolution</h2>
-                    <p>
-                        The data reveals a fascinating transformation in musical preferences over the years.
-                        Starting with a strong foundation in hip-hop during the late 2010s, there's been a
-                        gradual shift towards indie music, particularly indie rock and folk, in recent years.
-                        This trend could indicate a return to my musical roots of Hard Rock and Britpop from the highschool years.
-                        It could also indicate of a general trend in the music industry where in the late 2010s Hip Hop ruled the charts, while Pop takes back over in recent years.
-                    </p>
-                    <div className="flex items-center justify-center gap-4 my-8">
-                        <div className="h-px bg-slate-600 flex-1" />
-                        <Headphones className="w-5 h-5 text-slate-400" />
-                        <div className="h-px bg-slate-600 flex-1" />
-                    </div>
-
-
-                    <h2>Artist Frequency</h2>
-                    <p>
-                        Looking at the most frequently appearing artists reveals an interesting pattern - while Joji,
-                        Drake, and Kanye West emerge as the top three most featured artists, they represent a small
-                        minority in an otherwise incredibly diverse collection. The fact that only a select few artists
-                        appear more than once, with the vast majority appearing just once, demonstrates a commitment
-                        to exploring different voices and styles rather than repeatedly returning to the same artists.
-                        <br />
-                        <span className="text-sm text-slate-400 italic">*This is also a testament that while my favorite artists include Frank Ocean and Kendrick Lamar, they don't release enough music to be featured consistently.</span>
-                    </p>
-
                     <section className="mt-8 rounded-lg bg-slate-800/50 p-6" aria-labelledby="hall-of-fame-heading">
                         <h2 id="hall-of-fame-heading" className="mt-0 flex items-center gap-2 text-slate-100">
                             <Trophy className="h-6 w-6 text-amber-300" />
@@ -250,6 +220,37 @@ function InsightsPage() {
                             </p>
                         </div>
                     </section>
+
+                    <h2>Artist Frequency</h2>
+                    <p>
+                        Looking at the most frequently appearing artists reveals an interesting pattern - while Joji,
+                        Drake, and Kanye West emerge as the top three most featured artists, they represent a small
+                        minority in an otherwise incredibly diverse collection. The fact that only a select few artists
+                        appear more than once, with the vast majority appearing just once, demonstrates a commitment
+                        to exploring different voices and styles rather than repeatedly returning to the same artists.
+                        <br />
+                        <span className="text-sm text-slate-400 italic">*This is also a testament that while my favorite artists include Frank Ocean and Kendrick Lamar, they don't release enough music to be featured consistently.</span>
+                    </p>
+
+                    <div className="flex items-center justify-center gap-4 my-8">
+                        <div className="h-px bg-slate-600 flex-1" />
+                        <Headphones className="w-5 h-5 text-slate-400" />
+                        <div className="h-px bg-slate-600 flex-1" />
+                    </div>
+
+                    <div className="mt-8 p-6 bg-slate-800/50 rounded-lg">
+                        <Line options={options} data={data} />
+                    </div>
+
+                    <h2>Genre Evolution</h2>
+                    <p>
+                        The data reveals a fascinating transformation in musical preferences over the years.
+                        Starting with a strong foundation in hip-hop during the late 2010s, there's been a
+                        gradual shift towards indie music, particularly indie rock and folk, in recent years.
+                        This trend could indicate a return to my musical roots of Hard Rock and Britpop from the highschool years.
+                        It could also indicate of a general trend in the music industry where in the late 2010s Hip Hop ruled the charts, while Pop takes back over in recent years.
+                    </p>
+
                 </div>
             </div>
         </div>

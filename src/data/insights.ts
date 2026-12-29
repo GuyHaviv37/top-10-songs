@@ -47,7 +47,7 @@ export function getArtistAppearances(): HallOfFameArtist[] {
             const appearances = appearancesByArtist.get(artist) ?? [];
             appearances.push({
                 year: Number(year) as Year,
-                rank: songs.length - index,
+                rank: index + 1,
                 song: song.title,
             });
             appearancesByArtist.set(artist, appearances);
