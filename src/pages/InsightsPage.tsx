@@ -216,7 +216,7 @@ function InsightsPage() {
                                 </div>
                             )}
                             <p className="mt-5 text-sm text-slate-400">
-                                {singleAppearanceArtistCount} artists for the rest of them (one appearance each).
+                                {singleAppearanceArtistCount} artists appeared only once.
                             </p>
                         </div>
                     </section>

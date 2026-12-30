@@ -72,9 +72,9 @@ export const songsByYear: YearList = {
       genre: "Alternative" 
     },
     { 
-      title: "The Great Divide: The Last Of The Bugs",
+      title: "The Great Divide",
       artist: "Noah Kahan",
-      album: "The Great Divide",
+      album: "The Great Divide: The Last Of The Bugs",
       youtubeUrl: "https://www.youtube.com/watch?v=SKs80r2Lp34",
       albumCover: "https://dn720904.ca.archive.org/0/items/mbid-e960b780-f169-49bc-96f8-f5b7ae262782/mbid-e960b780-f169-49bc-96f8-f5b7ae262782-44262622205_thumb250.jpg",
       genre: "Indie folk" 
