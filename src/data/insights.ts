@@ -25,29 +25,51 @@ export const getGenreCounts = (): YearlyGenreCounts[] => {
     })).sort((a, b) => a.year - b.year);
 };
 
-// Add this helper function before InsightsPage
-export function getArtistCounts() {
-    const counts: { [key: string]: number } = {};
+export interface ArtistAppearance {
+    year: Year;
+    rank: number;
+    song: string;
+}
 
-    Object.values(songsByYear).forEach(songs => {
-        songs.forEach(song => {
-            // Remove featuring artists for counting
-            const mainArtist = song.artist.split('(')[0].trim();
-            counts[mainArtist] = (counts[mainArtist] || 0) + 1;
+export interface HallOfFameArtist {
+    artist: string;
+    appearances: ArtistAppearance[];
+    averageRank: number;
+}
+
+export function getArtistAppearances(): HallOfFameArtist[] {
+    const appearancesByArtist = new Map<string, ArtistAppearance[]>();
+
+    Object.entries(songsByYear).forEach(([year, songs]) => {
+        songs.forEach((song, index) => {
+            // Keep the primary billing artist, matching the previous artist-count logic.
+            const artist = song.artist.split('(')[0].trim();
+            const appearances = appearancesByArtist.get(artist) ?? [];
+            appearances.push({
+                year: Number(year) as Year,
+                rank: index + 1,
+                song: song.title,
+            });
+            appearancesByArtist.set(artist, appearances);
         });
     });
 
-    // Split into frequent artists (>=2) and others
-    const frequentArtists = Object.entries(counts)
-        .filter(([_, count]) => count >= 2)
-        .sort((a, b) => b[1] - a[1]);
+    return Array.from(appearancesByArtist, ([artist, appearances]) => ({
+        artist,
+        appearances,
+        averageRank: appearances.reduce((sum, appearance) => sum + appearance.rank, 0) / appearances.length,
+    }))
+        .filter(entry => entry.appearances.length > 1)
+        .sort((a, b) => b.appearances.length - a.appearances.length
+            || a.averageRank - b.averageRank
+            || a.artist.localeCompare(b.artist));
+}
 
-    const otherCount = Object.values(counts)
-        .filter(count => count < 2)
-        .reduce((sum, count) => sum + count, 0);
-
-    return {
-        labels: [...frequentArtists.map(([artist]) => artist), 'Other'],
-        data: [...frequentArtists.map(([_, count]) => count), otherCount]
-    };
+export function getSingleAppearanceArtistCount(): number {
+    const counts = new Map<string, number>();
+    Object.values(songsByYear).flat().forEach(song => {
+        const artist = song.artist.split('(')[0].trim();
+        counts.set(artist, (counts.get(artist) ?? 0) + 1);
+    });
+    return Array.from(counts.values()).filter(count => count === 1).length;
 }

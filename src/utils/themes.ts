@@ -12,6 +12,16 @@ export interface YearTheme {
 }
 
 export const yearThemes: Record<Year, YearTheme> = {
+  2026: {
+    background: 'from-lime-100 via-emerald-100 to-teal-200',
+    cardBg: 'bg-white/90 backdrop-blur-sm',
+    accent: 'border-l-4 border-lime-500',
+    text: 'text-emerald-950',
+    numberColor: 'text-lime-400',
+    buttonBg: 'bg-lime-100',
+    buttonText: 'text-emerald-800',
+    buttonHoverBg: 'hover:bg-lime-200'
+  },
   2025: {
     background: 'from-red-100 via-pink-100 to-purple-200',
     cardBg: 'bg-white/90 backdrop-blur-sm',
